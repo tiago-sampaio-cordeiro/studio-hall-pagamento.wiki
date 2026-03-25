@@ -1,4 +1,4 @@
-O Studio Hall Pagamento é uma aplicação web para gerenciamento de funcionários e cálculo de pagamentos. O sistema suporta dois regimes de contratação — CLT e Freelancer — com funcionalidades distintas para cada tipo.
+O Studio Hall Pagamento é uma aplicação web para gerenciamento de funcionários e cálculo de pagamentos. O sistema suporta dois regimes de contratação — CLT e Freelancer — com calculos de pagamento distintos para cada tipo. 
 
 **Principais funcionalidades:**
 - Cadastro e edição de funcionários (CLT e Freelancer)
