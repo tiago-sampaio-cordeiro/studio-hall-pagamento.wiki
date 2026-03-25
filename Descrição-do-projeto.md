@@ -17,4 +17,3 @@ O Studio Hall Pagamento é uma aplicação web para gerenciamento de funcionári
 | Frontend | Tailwind CSS + Hotwire (Turbo + Stimulus) |
 | Componentização | ViewComponent |
 | Servidor | Puma |
-| Assets | Propshaft + Importmap |
